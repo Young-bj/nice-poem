@@ -1,0 +1,12 @@
+import { defineConfig } from 'vite'
+import vue from '@vitejs/plugin-vue'
+
+// https://vite.dev/config/
+export default defineConfig({
+  plugins: [vue()],
+  server: {
+    port: 5173, // 固定端口为 5173
+    strictPort: true, // 严格使用指定端口，若被占用则报错
+    allowedHosts: ['localhost', '5c3eba33.r36.cpolar.top'] // 允许的主机名
+  }
+})
